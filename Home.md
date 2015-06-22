@@ -9,6 +9,7 @@ This can contain events from the [filesystem](https://github.com/syncthing/synct
 If no changes occur after some [timeout](https://github.com/syncthing/syncthing-inotify/blob/fa6ba15cbdfab99efc3d5ce26e711266c8ff0402/syncwatcher.go#L633) we check if something needs to be done.
 
 On any filesystem or Syncthing event, we set the timeout value to 500ms. This is the timeframe that will aggregated all changes before sending an index request to Syncthing. It has two purposes:
+
 1. Accumulate filesystem changes in a single rest request. This is pretty smart as it will use a heuristic to index an entire folder, a folder hierarchy or individual files. The filesystem hierarchy is used to filter redundant events (e.g. if `f` is a new folder, all changes within f can be filtered). We also filter patterns that are matched by custom ignore patterns listed in Syncthing.
 2. Filter filesystem events that are caused by Syncthing. This is a bit complex because we can receive filesystem events before Syncthing informs us about a 'finish' event (and the other way around).
 
