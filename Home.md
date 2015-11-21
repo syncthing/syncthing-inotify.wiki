@@ -35,3 +35,6 @@ As long as it's running, Syncthing-inotify will automatically extend the rescan 
 - 0 and 2 mean a clean exit
 - 1 means a fatal error
 - 3 means we request a restart from the parent process
+
+### Repositories
+Syncthing-inotify is part of the [arch linux official packages](https://www.archlinux.org/packages/?name=syncthing-inotify)
