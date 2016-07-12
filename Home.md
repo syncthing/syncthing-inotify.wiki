@@ -28,7 +28,7 @@ The following enumeration shows the preferred way to start Syncthing-Inotify:
 1. Use `-csrf`
 
 ### Extending the rescan interval of Syncthing
-As long as it's running, Syncthing-inotify will automatically extend the rescan interval set by Syncthing. Therefore you do not need to modify the rescan interval yourself. Syncthing-inotify manages to do this by periodically informing Syncthing to not scan the folders (1 day per default). This rescan delay can be tweaked using the `-delay-scan` option.
+As long as it's running, Syncthing-inotify will automatically extend the rescan interval set by Syncthing. Therefore you do not need to modify the rescan interval yourself. Syncthing-inotify manages to do this by periodically informing Syncthing to not scan the folders (1 hour per default). This rescan delay can be tweaked using the `-delay-scan` option.
 
 ### Exit codes
 
